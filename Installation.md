@@ -11,7 +11,7 @@ This documentation provides step-by-step instructions for installing the Video S
 ## Installation Steps
 1. Download the [latest release](https://github.com/DannyAlas/qt-vid-score/releases/latest).
 2. Locate and double-click the downloaded file to start the installation process. 
-> NOTE: Since the .exe file is not digitally signed, Windows might flag the file as potentially malicious. This is a standard warning for unsigned applications. [See below](Bypassing Windows Security Warning) for bypassing the warning See here for more info.
+> NOTE: Since the .exe file is not digitally signed, Windows might flag the file as potentially malicious. This is a standard warning for unsigned applications. [See below](https://github.com/DannyAlas/qt-vid-score/wiki/Installation#bypassing-windows-security-warning) for bypassing the warning See here for more info.
 4. You may encounter a User Account Control dialog asking for permission to allow the app to make changes to your device. Click "Yes" to continue.
 5. The installation wizard will guide you through the rest of the process. Follow the on-screen instructions.
 6. Once the installation is complete, click "Finish" to exit the setup wizard.
