@@ -19,8 +19,12 @@ Your application data is stored in the Video Scoring folder within the user's lo
 * In the window that opens, navigate to the `Video Scoring` folder to access your application data.
 
 ## Bypassing Windows Security Warning
-If you see a warning titled "Windows protected your PC", click on "More info".
+### SmartScreen
+* If you see a warning titled "Windows protected your PC", click on "More info".
 This will reveal the "Run anyway" button. Click on it to proceed.
+### Virus Detected
+* If Windows has detected a virus, open MicrosoftDefender. Navigate to `Virus & threat protection` and find `Protection History` under `Current Threats`. If the detected threat was for `Trojan:Win32/Wacatac.B!ml` you may allow it by setting it in the Actions dropdown. 
+> This is a known issue of the free open-source [Inno Installer](https://jrsoftware.org/isinfo.php) used to bundle the application. Due to many threat actors also using the application to bundle their malware, the Windows Defenders machine learning algorithm has flagged these files. There is an open issue for this in the Microsoft Security Intelligence portal.
 
 # Uninstallation
 To uninstall the application, follow these steps:
