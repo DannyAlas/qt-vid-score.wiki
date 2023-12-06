@@ -1,9 +1,5 @@
 # Installation 
-
-## Introduction
-This documentation provides step-by-step instructions for installing the Video Scoring application on Windows operating systems. Please follow these instructions carefully to ensure a smooth installation process.
-
-## System Requirements
+#### System Requirements
 * Operating System: Windows 7, 8, 10, or 11.
 * Minimum RAM: 1Gb
 * Hard Disk Space: 100Mb
@@ -20,7 +16,7 @@ This documentation provides step-by-step instructions for installing the Video S
 Your application data is stored in the Video Scoring folder within the user's local AppData folder. To access this data, follow these steps:
 * Press Win + R to open the Run dialog box.
 * Type %LocalAppData% and press Enter.
-* In the window that opens, navigate to the Video Scoring folder to access your application data.
+* In the window that opens, navigate to the `Video Scoring` folder to access your application data.
 
 ## Bypassing Windows Security Warning
 If you see a warning titled "Windows protected your PC", click on "More info".
