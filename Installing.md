@@ -1,9 +1,3 @@
-# Installation 
-#### System Requirements
-* Operating System: Windows 7, 8, 10, or 11.
-* Minimum RAM: 1Gb
-* Hard Disk Space: 100Mb
-
 ## Installation Steps
 1. Download the [latest release](https://github.com/DannyAlas/qt-vid-score/releases/latest).
 2. Locate and double-click the downloaded file to start the installation process. 
@@ -32,3 +26,8 @@ To uninstall the application, follow these steps:
 * Search for "Add or remove programs" in the windows settings.
 * Find Video Scoring in the list, select it, and click on "Uninstall".
 * Follow the prompts to complete the uninstallation process.
+
+#### System Requirements
+* Operating System: Windows 7, 8, 10, or 11.
+* Minimum RAM: 1Gb
+* Hard Disk Space: 100Mb
