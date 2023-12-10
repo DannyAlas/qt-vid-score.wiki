@@ -10,7 +10,7 @@ The video can be navigated using the playback bar in the timeline. The playback 
 https://github.com/DannyAlas/qt-vid-score/assets/81212794/cc7bd05f-8779-44ef-a9fc-91ae3d2395cc
 
 # Adding Timestamps
-Hit `s` to start scoring a timestamp. This will sart a timestamp onset at the current frame. As you navigate the video, the timestamp offset will follow the playback bar. To end a timestamp, hit `s` again. This will end the timestamp at the current frame.  
+Hit `s` (by default) to start scoring a timestamp. This will sart a timestamp onset at the current frame. As you navigate the video, the timestamp offset will follow the playback bar. To end a timestamp, hit `s` again. This will end the timestamp at the current frame.  
 
 https://github.com/DannyAlas/qt-vid-score/assets/81212794/5a9f7aa1-e43d-4f80-88df-90de8d455653
 
